@@ -29,7 +29,7 @@ export default function Philosophy() {
     <section id="philosophy" className="relative overflow-hidden bg-bg py-28 sm:py-40">
       <div className="pointer-events-none absolute inset-0 opacity-25">
         <img
-          src="https://picsum.photos/seed/philosophy_bg/1800/1200"
+          src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=1800&h=1200&fit=crop"
           alt=""
           className="h-full w-full object-cover grayscale"
         />

@@ -1,6 +1,5 @@
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
-import { ArrowDown } from "lucide-react";
 import { useSmoothScroll } from "../lib/SmoothScroll";
 import MagneticButton from "./MagneticButton";
 import Marquee from "./Marquee";
@@ -21,8 +20,8 @@ export default function Hero() {
       <div className="absolute inset-0 z-0 overflow-hidden">
         <motion.img
           style={{ y: imgY }}
-          src="https://picsum.photos/seed/hero_form/2200/1400"
-          alt="Монументальная архитектура на закате — визитная карточка бюро"
+          src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=2200&h=1400&fit=crop"
+          alt="Современное архитектурное здание — фасад бюро"
           className="h-[130%] w-full scale-105 object-cover"
         />
         <motion.div style={{ opacity: overlayOpacity }} className="absolute inset-0 bg-gradient-to-b from-bg/60 via-bg/70 to-bg" />
@@ -114,17 +113,6 @@ export default function Hero() {
             />
       </div>
 
-      <button
-        onClick={() => {
-          const el = document.getElementById("philosophy");
-          if (el) scrollTo(el);
-        }}
-        data-cursor="link"
-        className="absolute bottom-24 left-1/2 z-10 hidden -translate-x-1/2 flex-col items-center gap-2 text-[0.65rem] uppercase tracking-[0.3em] text-muted sm:flex"
-      >
-        <span>Скролл</span>
-        <ArrowDown className="animate-bounce text-accent" size={16} />
-      </button>
     </section>
   );
 }

@@ -25,11 +25,11 @@ export const projects: Project[] = [
     location: "Набережная Тюляева, Москва",
     description:
       "Жилой квартал на набережной с приватными террасами и панорамным остеклением. Рост стоимости квадратного метра — 24% за первый год после сдачи. Лауреат премии «Лучший жилой комплекс года» 2025.",
-    image: "https://picsum.photos/seed/berega_main/1400/1000",
+    image: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1400&h=1000&fit=crop",
     gallery: [
-      "https://picsum.photos/seed/berega1/1000/700",
-      "https://picsum.photos/seed/berega2/1000/700",
-      "https://picsum.photos/seed/berega3/1000/700",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1000&h=700&fit=crop",
+      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&h=700&fit=crop",
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1000&h=700&fit=crop",
     ],
     span: "big",
   },
@@ -44,11 +44,11 @@ export const projects: Project[] = [
     location: "Москва-Сити, ММДЦ",
     description:
       "Вертикальный кампус класса А+ с собственной энергосистемой и цифровым двойником здания. Заполняемость арендных площадей — 98% в первый квартал. Сертифицирован LEED Gold.",
-    image: "https://picsum.photos/seed/shpil_main/1000/1400",
+    image: "https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=1000&h=1400&fit=crop",
     gallery: [
-      "https://picsum.photos/seed/shpil1/1000/700",
-      "https://picsum.photos/seed/shpil2/1000/700",
-      "https://picsum.photos/seed/shpil3/1000/700",
+      "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1000&h=700&fit=crop",
+      "https://images.unsplash.com/photo-1518005020951-eccb494ad742?w=1000&h=700&fit=crop",
+      "https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=1000&h=700&fit=crop",
     ],
     span: "tall",
   },
@@ -63,11 +63,11 @@ export const projects: Project[] = [
     location: "Культурный кластер, Ханты-Мансийск",
     description:
       "Выставочное пространство из монолитного бетона с верхне-боковым освещением. Лауреат международной премии AR Emerging Architecture 2024. Интегрированный амфитеатр на 200 мест.",
-    image: "https://picsum.photos/seed/arthouse_main/800/1400",
+    image: "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800&h=1400&fit=crop",
     gallery: [
-      "https://picsum.photos/seed/arthouse1/1000/700",
-      "https://picsum.photos/seed/arthouse2/1000/700",
-      "https://picsum.photos/seed/arthouse3/1000/700",
+      "https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=1000&h=700&fit=crop",
+      "https://images.unsplash.com/photo-1600566753086-00f18f2b7c1e?w=1000&h=700&fit=crop",
+      "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=1000&h=700&fit=crop",
     ],
     span: "wide",
   },
@@ -82,11 +82,11 @@ export const projects: Project[] = [
     location: "Новая Москва, пос. Коммунарка",
     description:
       "Школа с замкнутым энергоциклом, деревянным каркасом и рекуперацией тепла. Углеродный след ниже нормы на 40%. Проект реализуется совместно с финским бюро JKMM.",
-    image: "https://picsum.photos/seed/campus_main/1000/1400",
+    image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1000&h=1400&fit=crop",
     gallery: [
-      "https://picsum.photos/seed/campus1/1000/700",
-      "https://picsum.photos/seed/campus2/1000/700",
-      "https://picsum.photos/seed/campus3/1000/700",
+      "https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=1000&h=700&fit=crop",
+      "https://images.unsplash.com/photo-1600585152915-d208bec867a1?w=1000&h=700&fit=crop",
+      "https://images.unsplash.com/photo-1600573472591-ee6c9e5f8590?w=1000&h=700&fit=crop",
     ],
     span: "tall",
   },
@@ -101,11 +101,11 @@ export const projects: Project[] = [
     location: "Побережье Чёрного моря, Геленджик",
     description:
       "Террасированный отель, вписанный в рельеф склона, с бесконечными бассейнами на каждом уровне. Прогноз ADR выше рынка на 35%. Запроектирован собственный источник водоснабжения.",
-    image: "https://picsum.photos/seed/azura_main/1400/1000",
+    image: "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1400&h=1000&fit=crop",
     gallery: [
-      "https://picsum.photos/seed/azura1/1000/700",
-      "https://picsum.photos/seed/azura2/1000/700",
-      "https://picsum.photos/seed/azura3/1000/700",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1000&h=700&fit=crop",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1000&h=700&fit=crop",
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1000&h=700&fit=crop",
     ],
     span: "big",
   },
@@ -120,11 +120,11 @@ export const projects: Project[] = [
     location: "Индустриальный квартал, Москва",
     description:
       "Реконструкция промышленного цеха 1950-х под креативный офис с сохранением исторического фасада и перекрытий. Сегодня здесь размещается штаб-квартира крупного IT-холдинга.",
-    image: "https://picsum.photos/seed/loft7_main/800/1400",
+    image: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=800&h=1400&fit=crop",
     gallery: [
-      "https://picsum.photos/seed/loft7_1/1000/700",
-      "https://picsum.photos/seed/loft7_2/1000/700",
-      "https://picsum.photos/seed/loft7_3/1000/700",
+      "https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=1000&h=700&fit=crop",
+      "https://images.unsplash.com/photo-1518005020951-eccb494ad742?w=1000&h=700&fit=crop",
+      "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1000&h=700&fit=crop",
     ],
     span: "wide",
   },
@@ -143,28 +143,28 @@ export const services: ServiceRow[] = [
     title: "Концепция",
     description:
       "От первого эскиза до объёмной модели: оцениваем инсоляцию, виды и экономику ещё до старта проектирования. Форма служит капитализации, а не наоборот.",
-    image: "https://picsum.photos/seed/serv_conc/900/1200",
+    image: "https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=900&h=1200&fit=crop",
   },
   {
     index: "02",
     title: "Проектирование",
     description:
       "Полный цикл рабочей документации: архитектурные, конструктивные и инженерные разделы в единой BIM-модели без коллизий и задержек на площадке.",
-    image: "https://picsum.photos/seed/serv_proj/900/1200",
+    image: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=900&h=1200&fit=crop",
   },
   {
     index: "03",
     title: "Ландшафт",
     description:
       "Интеграция здания в среду: рельеф, озеленение кровель и дворовых пространств повышают привлекательность объекта для конечного покупателя.",
-    image: "https://picsum.photos/seed/serv_land/900/1200",
+    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900&h=1200&fit=crop",
   },
   {
     index: "04",
     title: "Интерьер",
     description:
       "Дизайн общественных и жилых интерьеров, который согласуется с архитектурой здания и работает на общий инвестиционный сценарий.",
-    image: "https://picsum.photos/seed/serv_inter/900/1200",
+    image: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=900&h=1200&fit=crop",
   },
 ];
 
@@ -192,22 +192,22 @@ export const team: TeamMember[] = [
   {
     name: "Илья Архипов",
     role: "Основатель, главный архитектор",
-    image: "https://picsum.photos/seed/team_ilya/600/760",
+    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=760&fit=crop&crop=face",
   },
   {
     name: "Анна Белова",
     role: "Ведущий архитектор проектов",
-    image: "https://picsum.photos/seed/team_anna/600/760",
+    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&h=760&fit=crop&crop=face",
   },
   {
     name: "Дмитрий Коваль",
     role: "Инженер-конструктор",
-    image: "https://picsum.photos/seed/team_dima/600/760",
+    image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=600&h=760&fit=crop&crop=face",
   },
   {
     name: "Елена Соколова",
     role: "Дизайнер интерьеров",
-    image: "https://picsum.photos/seed/team_lena/600/760",
+    image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=600&h=760&fit=crop&crop=face",
   },
 ];
 
@@ -223,19 +223,19 @@ export const testimonials: Testimonial[] = [
     name: "Елена Марчук",
     role: "Девелопер, ГК «Основа»",
     quote: "Сотрудничаем с FORM пять лет. Каждый объект сдаётся в срок и с показателями выше плана по продажам.",
-    image: "https://picsum.photos/seed/test_elena/300/300",
+    image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=300&h=300&fit=crop&crop=face",
   },
   {
     name: "Максим Орлов",
     role: "Частный инвестор",
     quote: "Шпиль превзошёл ожидания — арендаторы выстроились в очередь ещё на этапе строительства. Лучшее вложение за 10 лет.",
-    image: "https://picsum.photos/seed/test_max/300/300",
+    image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&h=300&fit=crop&crop=face",
   },
   {
     name: "Ирина Ким",
     role: "Директор фонда «Урбанистика»",
     quote: "Бюро задаёт тренды: их параметрические решения и работа с устойчивостью — ориентир для всей индустрии.",
-    image: "https://picsum.photos/seed/test_irina/300/300",
+    image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300&h=300&fit=crop&crop=face",
   },
 ];
 
