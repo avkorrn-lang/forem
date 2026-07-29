@@ -14,7 +14,7 @@ export default function About() {
           </Reveal>
           <Reveal delay={0.05}>
             <h2 className="font-heading text-[clamp(2rem,5vw,3.5rem)] font-extrabold uppercase leading-none tracking-tight text-accent">
-              Философия дела
+              О бюро в цифрах
             </h2>
           </Reveal>
           <Reveal delay={0.1}>

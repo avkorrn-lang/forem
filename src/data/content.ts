@@ -157,7 +157,7 @@ export const services: ServiceRow[] = [
     title: "Ландшафт",
     description:
       "Интеграция здания в среду: рельеф, озеленение кровель и дворовых пространств повышают привлекательность объекта для конечного покупателя.",
-    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900&h=1200&fit=crop",
+    image: "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=900&h=1200&fit=crop",
   },
   {
     index: "04",

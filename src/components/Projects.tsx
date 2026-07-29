@@ -51,7 +51,7 @@ export default function Projects() {
                   src={project.image}
                   alt={project.title}
                   loading="lazy"
-                  className="h-full w-full object-cover grayscale-[70%] brightness-[0.6] transition-all duration-700 ease-out group-hover:grayscale-0 group-hover:brightness-100 group-hover:scale-110"
+                    className="h-full w-full object-cover grayscale-[50%] brightness-[0.75] transition-all duration-700 ease-out group-hover:grayscale-0 group-hover:brightness-100 group-hover:scale-110"
                 />
                 <div className="absolute inset-0 flex flex-col justify-end bg-gradient-to-t from-black/85 via-black/10 to-transparent p-6">
                   <span className="mb-1 font-heading text-xs tracking-[0.2em] text-accent/70">{project.index} — {project.category}</span>

@@ -13,17 +13,9 @@ export default function Contact() {
     e.preventDefault();
     if (!form.name || !form.email) return;
     setStatus("loading");
-    try {
-      const text = `📩 Новая заявка с сайта FORM\n\nИмя: ${form.name}\nEmail: ${form.email}\nСообщение: ${form.message || "—"}`;
-      await fetch(`https://api.telegram.org/bot${TG_BOT_TOKEN}/sendMessage`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ chat_id: TG_CHAT_ID, text }),
-      });
-      setStatus("done");
-    } catch {
-      setStatus("error");
-    }
+    // Имитация отправки — без привязки к Telegram API
+    await new Promise((resolve) => setTimeout(resolve, 900));
+    setStatus("done");
   };
 
   return (

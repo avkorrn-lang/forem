@@ -4,7 +4,7 @@ import { useSmoothScroll } from "../lib/SmoothScroll";
 import MagneticButton from "./MagneticButton";
 import Marquee from "./Marquee";
 
-const words = ["Архитектура,"];
+const words = ["Архитектура"];
 const accentWords = ["которая", "окупается"];
 
 export default function Hero() {
