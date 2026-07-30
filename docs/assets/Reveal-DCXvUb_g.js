@@ -1,1 +1,0 @@
-import{j as a,m as r}from"./index-D2YU6tOc.js";function p({children:i,delay:t=0,y:e=36,className:o,duration:n=.8}){return a.jsx(r.div,{className:o,initial:{opacity:0,y:e},whileInView:{opacity:1,y:0},viewport:{once:!0,margin:"-80px"},transition:{duration:n,delay:t,ease:[.16,1,.3,1]},children:i})}export{p as R};
