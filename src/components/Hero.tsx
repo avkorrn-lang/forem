@@ -20,7 +20,7 @@ export default function Hero() {
       <div className="absolute inset-0 z-0 overflow-hidden">
         <motion.img
           style={{ y: imgY }}
-          src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=2200&h=1400&fit=crop"
+          src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&h=800&fit=crop"
           alt="Фасад современного архитектурного проекта"
           className="h-[130%] w-full scale-105 object-cover"
         />
@@ -66,7 +66,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.9, delay: 0.75, ease: [0.16, 1, 0.3, 1] }}
-            className="mt-8 max-w-lg text-base font-light leading-relaxed text-muted sm:text-lg"
+            className="mt-8 max-w-lg text-base font-light leading-relaxed text-ink/80 drop-shadow-[0_2px_4px_rgba(0,0,0,0.4)] sm:text-lg"
           >
             Проектируем здания с гарантией энергоэффективности и роста стоимости
             квадратного метра — в среднем на 18–24% за первый год после сдачи.
