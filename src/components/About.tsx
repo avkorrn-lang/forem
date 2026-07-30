@@ -47,7 +47,7 @@ export default function About() {
           <Reveal delay={0.1} className="relative">
           <div className="clip-corner-both relative overflow-hidden border border-accent/20">
             <img
-              src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=800&h=1000&fit=crop"
+              src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&h=1000&fit=crop"
               alt="Команда бюро FORM за работой"
               className="h-[420px] w-full object-cover grayscale-[35%] transition-all duration-700 hover:grayscale-0 sm:h-[540px]"
               loading="lazy"

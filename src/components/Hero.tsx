@@ -21,7 +21,7 @@ export default function Hero() {
         <motion.img
           style={{ y: imgY }}
           src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=2200&h=1400&fit=crop"
-          alt="Современное архитектурное здание — фасад бюро"
+          alt="Фасад современного архитектурного проекта"
           className="h-[130%] w-full scale-105 object-cover"
         />
         <motion.div style={{ opacity: overlayOpacity }} className="absolute inset-0 bg-gradient-to-b from-bg/60 via-bg/70 to-bg" />

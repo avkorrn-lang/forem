@@ -27,9 +27,9 @@ export const projects: Project[] = [
       "Жилой квартал на набережной с приватными террасами и панорамным остеклением. Рост стоимости квадратного метра — 24% за первый год после сдачи. Лауреат премии «Лучший жилой комплекс года» 2025.",
     image: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1400&h=1000&fit=crop",
     gallery: [
-      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1000&h=700&fit=crop",
-      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&h=700&fit=crop",
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1000&h=700&fit=crop",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1000&h=700&fit=crop",
+      "https://images.unsplash.com/photo-1600573472591-ee6c9e5f8590?w=1000&h=700&fit=crop",
+      "https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=1000&h=700&fit=crop",
     ],
     span: "big",
   },
@@ -63,11 +63,11 @@ export const projects: Project[] = [
     location: "Культурный кластер, Ханты-Мансийск",
     description:
       "Выставочное пространство из монолитного бетона с верхне-боковым освещением. Лауреат международной премии AR Emerging Architecture 2024. Интегрированный амфитеатр на 200 мест.",
-    image: "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800&h=1400&fit=crop",
+    image: "https://images.unsplash.com/photo-1518998053901-5348d3961a04?w=800&h=1400&fit=crop",
     gallery: [
-      "https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=1000&h=700&fit=crop",
-      "https://images.unsplash.com/photo-1600566753086-00f18f2b7c1e?w=1000&h=700&fit=crop",
-      "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=1000&h=700&fit=crop",
+      "https://images.unsplash.com/photo-1544967082-d9d25d867d66?w=1000&h=700&fit=crop",
+      "https://images.unsplash.com/photo-1565098772267-60af42b81ef2?w=1000&h=700&fit=crop",
+      "https://images.unsplash.com/photo-1461360228754-6e81c478b882?w=1000&h=700&fit=crop",
     ],
     span: "wide",
   },
@@ -82,11 +82,11 @@ export const projects: Project[] = [
     location: "Новая Москва, пос. Коммунарка",
     description:
       "Школа с замкнутым энергоциклом, деревянным каркасом и рекуперацией тепла. Углеродный след ниже нормы на 40%. Проект реализуется совместно с финским бюро JKMM.",
-    image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1000&h=1400&fit=crop",
+    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1000&h=1400&fit=crop",
     gallery: [
-      "https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=1000&h=700&fit=crop",
-      "https://images.unsplash.com/photo-1600585152915-d208bec867a1?w=1000&h=700&fit=crop",
-      "https://images.unsplash.com/photo-1600573472591-ee6c9e5f8590?w=1000&h=700&fit=crop",
+      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&h=700&fit=crop",
+      "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=1000&h=700&fit=crop",
+      "https://images.unsplash.com/photo-1600566753086-00f18f2b7c1e?w=1000&h=700&fit=crop",
     ],
     span: "tall",
   },
@@ -101,11 +101,11 @@ export const projects: Project[] = [
     location: "Побережье Чёрного моря, Геленджик",
     description:
       "Террасированный отель, вписанный в рельеф склона, с бесконечными бассейнами на каждом уровне. Прогноз ADR выше рынка на 35%. Запроектирован собственный источник водоснабжения.",
-    image: "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1400&h=1000&fit=crop",
+    image: "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1400&h=1000&fit=crop",
     gallery: [
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1000&h=700&fit=crop",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1000&h=700&fit=crop",
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1000&h=700&fit=crop",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000&h=700&fit=crop",
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=1000&h=700&fit=crop",
+      "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000&h=700&fit=crop",
     ],
     span: "big",
   },
@@ -197,7 +197,7 @@ export const team: TeamMember[] = [
   {
     name: "Анна Белова",
     role: "Ведущий архитектор проектов",
-    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&h=760&fit=crop&crop=face",
+    image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600&h=760&fit=crop&crop=face",
   },
   {
     name: "Дмитрий Коваль",
@@ -207,7 +207,7 @@ export const team: TeamMember[] = [
   {
     name: "Елена Соколова",
     role: "Дизайнер интерьеров",
-    image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=600&h=760&fit=crop&crop=face",
+    image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600&h=760&fit=crop&crop=face",
   },
 ];
 
@@ -223,19 +223,19 @@ export const testimonials: Testimonial[] = [
     name: "Елена Марчук",
     role: "Девелопер, ГК «Основа»",
     quote: "Сотрудничаем с FORM пять лет. Каждый объект сдаётся в срок и с показателями выше плана по продажам.",
-    image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=300&h=300&fit=crop&crop=face",
+    image: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=300&h=300&fit=crop&crop=face",
   },
   {
     name: "Максим Орлов",
     role: "Частный инвестор",
     quote: "Шпиль превзошёл ожидания — арендаторы выстроились в очередь ещё на этапе строительства. Лучшее вложение за 10 лет.",
-    image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&h=300&fit=crop&crop=face",
+    image: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=300&h=300&fit=crop&crop=face",
   },
   {
     name: "Ирина Ким",
     role: "Директор фонда «Урбанистика»",
     quote: "Бюро задаёт тренды: их параметрические решения и работа с устойчивостью — ориентир для всей индустрии.",
-    image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300&h=300&fit=crop&crop=face",
+    image: "https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=300&h=300&fit=crop&crop=face",
   },
 ];
 
